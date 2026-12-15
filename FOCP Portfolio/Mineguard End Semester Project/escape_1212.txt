@@ -1,0 +1,5 @@
+North_Gallery -> EXIT metres=300 paths=1 minutes=7.50
+East_Drift -> North_Gallery -> EXIT metres=700 paths=2 minutes=19.50
+Deep_Seam -> North_Gallery -> EXIT metres=800 paths=2 minutes=22.00
+West_Panel metres=0 paths=0 NO-ESCAPE minutes=-1.00
+Old_Works metres=0 paths=0 NO-ESCAPE minutes=-1.00

@@ -1,0 +1,1 @@
+Public academic preview. Original users.txt, workers.txt, rejected.txt, mine_log.txt and executable are omitted for privacy/security. Use authorized local test data to run the complete project. Not a real mine safety system.
